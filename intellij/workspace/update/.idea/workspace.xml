@@ -39,6 +39,7 @@
       <shortenClasspath name="ARGS_FILE" merge:id="name()"/>
       <option name="METHOD_NAME" value=""/>
       <option name="TEST_OBJECT" value="class"/>
+      <option name="NEW_TEST_OBJECT" value="class"/>
       <method v="2" merge:id="@v">
         <option name="Make" enabled="true"/>
       </method>
